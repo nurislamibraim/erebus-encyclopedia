@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EREBUS | The Absolute Darkness</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080710;
+ color:#eee;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:25px 16px;
+ text-align:center;
+ background:linear-gradient(135deg,#100b20,#241039,#080710);
+ border-bottom:1px solid #603b86;
+}
+h1{
+ font-size:38px;
+ letter-spacing:5px;
+ color:#d8b5ff;
+ margin:10px;
+}
+header p{color:#aaa}
+nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:10px;
+ padding:15px;
+ background:#100d19;
+ position:sticky;
+ top:0;
+}
+nav a{
+ color:#d8b5ff;
+ text-decoration:none;
+ padding:9px;
+}
+main{max-width:900px;margin:auto;padding:18px}
+section{
+ background:#14111f;
+ border:1px solid #39284e;
+ border-radius:14px;
+ padding:20px;
+ margin:20px 0;
+}
+h2{color:#c69aff}
+.hero{
+ text-align:center;
+ padding:55px 15px;
+ background:radial-gradient(circle,#332047,#100b19 65%);
+}
+.hero h2{font-size:28px}
+.stat{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.stat div{
+ background:#21182e;
+ padding:15px;
+ border-radius:10px;
+}
+small{color:#b99ad9}
+footer{text-align:center;padding:30px;color:#888}
+</style>
+</head>
+<body>
+<header>
+<h1>EREBUS</h1>
+<p>THE ABSOLUTE DARKNESS</p>
+</header>
+<nav>
+<a href="#about">Тұлға</a>
+<a href="#power">Қабілеттер</a>
+<a href="#weak">Әлсіз тұстары</a>
+<a href="#world">Әлемі</a>
+<a href="#form">Формасы</a>
+</nav>
+<main>
+<section class="hero">
+<h2>ҚАРАҢҒЫЛЫҚТЫҢ ИЕСІ</h2>
+<p>Ғарыштан тыс жаратылыс. Әділдік пен бейбітшілікті таңдаған тіршілік иесі.</p>
+<small>Шын есімі: Қасым</small>
+</section>
+
+<section id="about">
+<h2>01. Эребус кім?</h2>
+<p>Эребус — Кнуллмен бір уақытта дүниеге келген ерекше тіршілік иесі. Оның адамға ұқсас келбеті бар. Жердегі шын есімі — Қасым. Туған жері — Алматы, Қазақстан.</p>
+<p>Ол мейірімді, әділ және бейбітшілікті жақсы көреді. Соғысты қаламайды.</p>
+</section>
+
+<section id="power">
+<h2>02. Қабілеттері</h2>
+<div class="stat">
+<div><small>Бастапқы соққы</small><h3>9 галактика</h3></div>
+<div><small>Жылдамдығы</small><h3>900 000 000 × c</h3></div>
+<div><small>Ашуланғанда</small><h3>5 есе өседі</h3></div>
+<div><small>Лазері</small><h3>1 галактика</h3></div>
+</div>
+<p>Оның күші әр ашуланған сайын бес есе артып отырады. Бұл өсу шексіз жалғасады.</p>
+<p>Денесі бедроктан жасалғандай төзімді. Шындықты өзгерту оған әсер етпейді.</p>
+</section>
+
+<section id="weak">
+<h2>03. Әлсіз тұстары</h2>
+<ul>
+<li>Кнуллдың қылышы денесіне жарақат түсіре алады.</li>
+<li>Криптоннан жасалған қарулар денесіне 20% енеді.</li>
+<li>Гендзюцу әсеріне түседі, бірақ күшінің 60%-ын сақтайды.</li>
+<li>Гендзюцудан бір минут ішінде өздігінен шыға алады.</li>
+</ul>
+</section>
+
+<section id="form">
+<h2>04. Қараңғылық формасы</h2>
+<p>Ашуланған кезде оның бүкіл денесін қап-қара көлеңке басады. Күндіз де денесі жарықсыз қараңғылық секілді көрінеді. Тек аппақ көздері ерекшеленеді.</p>
+</section>
+
+<section id="world">
+<h2>05. Эребус әлемі</h2>
+<ul>
+<li>Жер көлеміндегі планета Күнмен тең.</li>
+<li>60% құрлық, 40% су.</li>
+<li>Климаты Жермен бірдей.</li>
+<li>Қара құрдымдар мүлдем жоқ.</li>
+<li>Соғысқа тыйым салынған.</li>
+<li>Қоғамдық көлік тегін.</li>
+<li>Ғарыш құстары өмір сүруге бейімделген.</li>
+<li>Табиғатты зиянды қалдықтардан қорғайтын сиқыр бар.</li>
+</ul>
+</section>
+</main>
+<footer>
+EREBUS ENCYCLOPEDIA © 2026<br>
+A fictional universe created by its author.
+</footer>
+</body>
+</html>
